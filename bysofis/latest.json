@@ -1,15 +1,15 @@
 {
-  "version": "0.9.1-D.24",
-  "notes": "Sohbet kolayliklari ve durum/kota gostergeleri, guncelleme seridi, kapanmayan satir duzeltmesi. Codex CLI motor destegi. Yonetici izni gereken adimlar ekranda sorulur; kart alt surecleri izlenir. Kampus: karakterler kadrodaki gorunusle cizilir, yoneticiler takim elbiseli, daha gercekci ofis. Toplu kapi duzeltmeleri.",
-  "pub_date": "2026-11-27T15:02:43.355154500+00:00",
+  "version": "0.9.1-D.25",
+  "notes": "Claude ile kosan kartlar artik her zaman kendi ayri kopyasinda calisir (ana klasor kirliyken de); ayni klasorde karisma olmaz. Olursa iyi listesinin son kartlari: guven ve destek araclari, ofis sahneleri, isi geri al, kapi ve duman kontrolleri. Tepsideki Cikis ile ayni guvenli cikis komutu (ajans-arayuz --cikis); kabul turu bununla kapanir.",
+  "pub_date": "2026-11-28T22:43:53.656503900+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.24/BYS-Ofis_0.9.1-D.24_x64-setup.exe",
-      "sha256": "66b98f60aa39fdf3e5da6c6bca28a781955c1b40e462373abebecf85790048e8",
-      "url_zip": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.24/BYS-Ofis_0.9.1-D.24_x64-portatif.zip",
-      "sha256_zip": "fc703fd1b24f746fbf4a6730684495535365ac7a1d569e0c083f9264432c42b1"
+      "url": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.25/BYS-Ofis_0.9.1-D.25_x64-setup.exe",
+      "sha256": "94fe616d39dd7d987be96c829456fd0fb2810e55270253d072a61d4fae3df7d5",
+      "url_zip": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.25/BYS-Ofis_0.9.1-D.25_x64-portatif.zip",
+      "sha256_zip": "5d0d1aaff8df4ce08611d672e976a5f4c3dba215013381c65a2014d794855292"
     }
   },
   "app": "bysofis",
-  "imza": "16c252812e7aa0f1638f53231a25daf87a5ae9a5d6c666f92d41e8f89facad9389e0f8365ae06c4629ec0f77bc8ddba8187f837523444b70a415b8e8535b2404"
+  "imza": "2df34a60d4af8d55e7a3f91f6a34fb864e054a7629cf607a7e6e7287d57b745a1157b86b9d5d546473a0a3d12bf512feb426dd9e28f0311229bf3d9aefb20e04"
 }

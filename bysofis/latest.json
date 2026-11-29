@@ -1,15 +1,15 @@
 {
-  "version": "0.9.1-D.27",
-  "notes": "Engel onleme: farkli bilgisayar ve kurulum senaryolari, engel bekcisi (onlenebilir engeli kendisi cozer, ayni hata ikinci kez gorulurse Hata Kaydina yazar), kart acilirken ajan/klasor/motor dogrulamasi. Model kalitesi: Haiku ve hafif modeller otomatik secilmez, varsayilan en guclu model. Rol disiplini: kodu yazilimci, testi testci yapar; pasif ajanlar hicbir yerde gorunmez; pasif ajanlari yedege alma ve geri alma komutu. Is hicbir zaman rol yuzunden reddedilmez. Guncelleme gelince kosan isler kaydedilip guncellemeden sonra kaldigi yerden surer (30 dk bekleme ve kesilme yok). Antigravity kotasi dolunca isler hemen Claude ile surer. Gorsel kanit isteyen islerde yonerge her alana uygun ve basta verilir. Kurulum duman turu, surum goster ve surum koprusu duzeltmeleri. Isin birlestirilmesi, proje klasorunde ayni adla duran eski bir dosya yuzunden artik durmaz (eski dosya yedege alinir).",
-  "pub_date": "2026-11-29T06:06:07.642905400+00:00",
+  "version": "0.9.1-D.28",
+  "notes": "Esitleme ve kart akisi duzeltmeleri: yeni kartlar ve bagimliliklar iki bilgisayar arasinda kaybolmaz, kart dosyasinda cakisma isareti birakilmaz, baska makineye tasinan kart yanlis ertelenmez, iptal edilen testci karti onayi kilitlemez, Patron cevabi ilgili soruyu kapatir ve kart beklemeden surer. Bagimsiz inceleme: kilometre tasi kapanirken is, yazan modelden farkli ve hesabinizda acik bir modelle salt okuma incelenir (Ayarlar > Butce'den kapatilabilir; uygun model yoksa is durmaz). Parca secimi: elektronik, modul, 3D ve mekanik parcalar arastirma asamasinda yerel saticilar ve DigiKey/Mouser/LCSC stok, uretim durumu ve tedarik suresiyle dogrulanir; skiller gozden gecirildi. Kapi turlari hizlandi, toplu test surum cikarirken bekletilebilir, uygulama guvenli kapanir. Sunucu tek kaynak esitlemesi icin altyapi (varsayilan kapali, karma kip).",
+  "pub_date": "2026-11-29T17:59:09.590037100+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.27/BYS-Ofis_0.9.1-D.27_x64-setup.exe",
-      "sha256": "ad989a64490da68c3e68cbea4afe67df8957f6ede325a8e36a514b258aa92c4f",
-      "url_zip": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.27/BYS-Ofis_0.9.1-D.27_x64-portatif.zip",
-      "sha256_zip": "8014a690eec075e9d80dad55b66ea080540d8e7fe5ab1cbf548caa8584954671"
+      "url": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.28/BYS-Ofis_0.9.1-D.28_x64-setup.exe",
+      "sha256": "e0f3766470958a9c0ea95a26c8b26bbcf6403463aa3ca8147b140f8c64d4d729",
+      "url_zip": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.28/BYS-Ofis_0.9.1-D.28_x64-portatif.zip",
+      "sha256_zip": "82b1d93d661a3460b7dc92ab14471032063d9ea3c8aee2d58969ea6bcaeea7c7"
     }
   },
   "app": "bysofis",
-  "imza": "5cb61dab662512e218ef442d1c04b0c6c69455b9665d913b6ba6d360f45ef4950d2363fd092802d8e1de653ff5aac828de7dbb2bbe214dc59a8e4ce12c45f806"
+  "imza": "32763dea319f641d5d9f64f1da4c4ccda0c6ebdf4acc65106205024f8d0cb092bb4db496d9b8fa56b13d568bfe5d7593a99c5192d13026be621512943a66860d"
 }

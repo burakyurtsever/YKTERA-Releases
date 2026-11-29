@@ -1,15 +1,15 @@
 {
-  "version": "0.9.1-D.25",
-  "notes": "Claude ile kosan kartlar artik her zaman kendi ayri kopyasinda calisir (ana klasor kirliyken de); ayni klasorde karisma olmaz. Olursa iyi listesinin son kartlari: guven ve destek araclari, ofis sahneleri, isi geri al, kapi ve duman kontrolleri. Tepsideki Cikis ile ayni guvenli cikis komutu (ajans-arayuz --cikis); kabul turu bununla kapanir.",
-  "pub_date": "2026-11-28T22:43:53.656503900+00:00",
+  "version": "0.9.1-D.26",
+  "notes": "Engel onleme: farkli bilgisayar ve kurulum senaryolari, engel bekcisi (onlenebilir engeli kendisi cozer, ayni hata ikinci kez gorulurse Hata Kaydina yazar), kart acilirken ajan/klasor/motor dogrulamasi. Model kalitesi: Haiku ve hafif modeller otomatik secilmez, varsayilan en guclu model. Rol disiplini: kodu yazilimci, testi testci yapar; pasif ajanlar hicbir yerde gorunmez; pasif ajanlari yedege alma ve geri alma komutu. Is hicbir zaman rol yuzunden reddedilmez.",
+  "pub_date": "2026-11-29T00:02:23.965795500+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.25/BYS-Ofis_0.9.1-D.25_x64-setup.exe",
-      "sha256": "94fe616d39dd7d987be96c829456fd0fb2810e55270253d072a61d4fae3df7d5",
-      "url_zip": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.25/BYS-Ofis_0.9.1-D.25_x64-portatif.zip",
-      "sha256_zip": "5d0d1aaff8df4ce08611d672e976a5f4c3dba215013381c65a2014d794855292"
+      "url": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.26/BYS-Ofis_0.9.1-D.26_x64-setup.exe",
+      "sha256": "eecbf1fea94f10efb64edfe26827658e34b6c78a65aec009ce7d6ad748bbcd5f",
+      "url_zip": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.26/BYS-Ofis_0.9.1-D.26_x64-portatif.zip",
+      "sha256_zip": "e8a637b3b567a819b429aed4c0651ab94b412ffcbb38c7bfbe1b1fe3c8637580"
     }
   },
   "app": "bysofis",
-  "imza": "2df34a60d4af8d55e7a3f91f6a34fb864e054a7629cf607a7e6e7287d57b745a1157b86b9d5d546473a0a3d12bf512feb426dd9e28f0311229bf3d9aefb20e04"
+  "imza": "0c9864846e7f02c9dfa4da0d5cc8375ed3871519163293555206abc29308c553cde7ba07ade27919147d69fda065ba6595fa12114d2b1c2a9e22c15f0fdbd204"
 }

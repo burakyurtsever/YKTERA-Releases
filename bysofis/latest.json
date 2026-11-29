@@ -1,15 +1,15 @@
 {
-  "version": "0.9.1-D.26",
-  "notes": "Engel onleme: farkli bilgisayar ve kurulum senaryolari, engel bekcisi (onlenebilir engeli kendisi cozer, ayni hata ikinci kez gorulurse Hata Kaydina yazar), kart acilirken ajan/klasor/motor dogrulamasi. Model kalitesi: Haiku ve hafif modeller otomatik secilmez, varsayilan en guclu model. Rol disiplini: kodu yazilimci, testi testci yapar; pasif ajanlar hicbir yerde gorunmez; pasif ajanlari yedege alma ve geri alma komutu. Is hicbir zaman rol yuzunden reddedilmez.",
-  "pub_date": "2026-11-29T00:02:23.965795500+00:00",
+  "version": "0.9.1-D.27",
+  "notes": "Engel onleme: farkli bilgisayar ve kurulum senaryolari, engel bekcisi (onlenebilir engeli kendisi cozer, ayni hata ikinci kez gorulurse Hata Kaydina yazar), kart acilirken ajan/klasor/motor dogrulamasi. Model kalitesi: Haiku ve hafif modeller otomatik secilmez, varsayilan en guclu model. Rol disiplini: kodu yazilimci, testi testci yapar; pasif ajanlar hicbir yerde gorunmez; pasif ajanlari yedege alma ve geri alma komutu. Is hicbir zaman rol yuzunden reddedilmez. Guncelleme gelince kosan isler kaydedilip guncellemeden sonra kaldigi yerden surer (30 dk bekleme ve kesilme yok). Antigravity kotasi dolunca isler hemen Claude ile surer. Gorsel kanit isteyen islerde yonerge her alana uygun ve basta verilir. Kurulum duman turu, surum goster ve surum koprusu duzeltmeleri. Isin birlestirilmesi, proje klasorunde ayni adla duran eski bir dosya yuzunden artik durmaz (eski dosya yedege alinir).",
+  "pub_date": "2026-11-29T06:06:07.642905400+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.26/BYS-Ofis_0.9.1-D.26_x64-setup.exe",
-      "sha256": "eecbf1fea94f10efb64edfe26827658e34b6c78a65aec009ce7d6ad748bbcd5f",
-      "url_zip": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.26/BYS-Ofis_0.9.1-D.26_x64-portatif.zip",
-      "sha256_zip": "e8a637b3b567a819b429aed4c0651ab94b412ffcbb38c7bfbe1b1fe3c8637580"
+      "url": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.27/BYS-Ofis_0.9.1-D.27_x64-setup.exe",
+      "sha256": "ad989a64490da68c3e68cbea4afe67df8957f6ede325a8e36a514b258aa92c4f",
+      "url_zip": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.27/BYS-Ofis_0.9.1-D.27_x64-portatif.zip",
+      "sha256_zip": "8014a690eec075e9d80dad55b66ea080540d8e7fe5ab1cbf548caa8584954671"
     }
   },
   "app": "bysofis",
-  "imza": "0c9864846e7f02c9dfa4da0d5cc8375ed3871519163293555206abc29308c553cde7ba07ade27919147d69fda065ba6595fa12114d2b1c2a9e22c15f0fdbd204"
+  "imza": "5cb61dab662512e218ef442d1c04b0c6c69455b9665d913b6ba6d360f45ef4950d2363fd092802d8e1de653ff5aac828de7dbb2bbe214dc59a8e4ce12c45f806"
 }

@@ -1,15 +1,15 @@
 {
-  "version": "0.9.1-D.28",
-  "notes": "Esitleme ve kart akisi duzeltmeleri: yeni kartlar ve bagimliliklar iki bilgisayar arasinda kaybolmaz, kart dosyasinda cakisma isareti birakilmaz, baska makineye tasinan kart yanlis ertelenmez, iptal edilen testci karti onayi kilitlemez, Patron cevabi ilgili soruyu kapatir ve kart beklemeden surer. Bagimsiz inceleme: kilometre tasi kapanirken is, yazan modelden farkli ve hesabinizda acik bir modelle salt okuma incelenir (Ayarlar > Butce'den kapatilabilir; uygun model yoksa is durmaz). Parca secimi: elektronik, modul, 3D ve mekanik parcalar arastirma asamasinda yerel saticilar ve DigiKey/Mouser/LCSC stok, uretim durumu ve tedarik suresiyle dogrulanir; skiller gozden gecirildi. Kapi turlari hizlandi, toplu test surum cikarirken bekletilebilir, uygulama guvenli kapanir. Sunucu tek kaynak esitlemesi icin altyapi (varsayilan kapali, karma kip).",
-  "pub_date": "2026-11-29T17:59:09.590037100+00:00",
+  "version": "0.9.1-D.29",
+  "notes": "PCB tasarimi: yeni yerlesim ve yonlendirme yontemi. Ajan KiCad dosyasini elle duzenlemez; kucuk bir plan dosyasi uzerinde calisir, kartin resmini gorerek yerlestirir, cip veri sayfalarindaki onerilen yerlesimi tekrar kullanilabilir sablona cevirir, izleri otomatik yonlendirici (Freerouting) ceker, DRC hatalari resim uzerinde isaretlenir. KiCad aciksa degisiklikler canli olarak pencerede gorunur (KiCad API). Gerekli araclar (KiCad Python, kicad-python, Freerouting) resmi kaynaktan kullanici klasorune kurulur. PCB kartlari bitince ust/alt kart gorselleri kartta ve Gunluk te gorunur; planlayici PCB islerine dogru skill ve araclari kendiliginden verir. Bagimsiz inceleme duzeltmeleri: inceleme her zaman projenin ev bilgisayarinda ve incelenen isin kendi surumunde yapilir; urun bulunamazsa yanlis alarm ve duzeltme karti uretilmez; ayni is iki kez incelenmez; guncellemeden once kabul edilmis asamalar toplu incelenmez. Diger duzeltmeler: git deposu olan projede yanlis kod",
+  "pub_date": "2026-11-29T21:28:30.217831100+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.28/BYS-Ofis_0.9.1-D.28_x64-setup.exe",
-      "sha256": "e0f3766470958a9c0ea95a26c8b26bbcf6403463aa3ca8147b140f8c64d4d729",
-      "url_zip": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.28/BYS-Ofis_0.9.1-D.28_x64-portatif.zip",
-      "sha256_zip": "82b1d93d661a3460b7dc92ab14471032063d9ea3c8aee2d58969ea6bcaeea7c7"
+      "url": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.29/BYS-Ofis_0.9.1-D.29_x64-setup.exe",
+      "sha256": "0190704032f18cb468a056804f834019d4e6dd4f06bd6d1f5d74a9e6c508486c",
+      "url_zip": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.29/BYS-Ofis_0.9.1-D.29_x64-portatif.zip",
+      "sha256_zip": "d6a37d41c7d29b1175074a5e2271e33758fee6ace939b9e6be889e1d40674fb3"
     }
   },
   "app": "bysofis",
-  "imza": "32763dea319f641d5d9f64f1da4c4ccda0c6ebdf4acc65106205024f8d0cb092bb4db496d9b8fa56b13d568bfe5d7593a99c5192d13026be621512943a66860d"
+  "imza": "fe5734f88fb908c85f38c31c32079de92d9910b4357bd23a452443c8b2cfb09e13c3d91572db08da7c883ae551ae5bb946d7e703c88204f95a28219fad1a6a00"
 }

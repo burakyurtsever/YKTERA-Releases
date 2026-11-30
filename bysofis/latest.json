@@ -1,15 +1,15 @@
 {
-  "version": "0.9.1-D.30",
-  "notes": "Esitleme: kartlarin sunucuya ilk yuklenmesi sunucu hiz sinirina uyar ve kaldigi yerden surer; tam alim sayaclari tutarli; hesap genelinde tek komutla sunucu esitlemesine gecis (ajans esitle gecis), diger bilgisayarlar bos anlarinda kendiliginden gecer; guncellenen bilgisayar olu sayilmaz. Kart kosusu: eski ya da kilitli calisma klasoru karti durdurmaz, kart yeni klasorde kurulur; durdurulan ya da biten kartin arka planda biraktigi surecler kapanir; eski kartlarda bos kalan skill'ler kosu basinda eslenir. PCB: resmi Freerouting paketi kurulabilir, jar ve Java kurulumu da arac sayilir; KiCad betikleri uyari penceresinde takilmaz, her islem zaman sinirli; cikti UTF-8 ve sabit sonuc satiri, hazir bekleme komutu; yonlendirme duzlesince tur erken biter. Bagimsiz inceleme: ayni bulgu icin ikinci duzeltme karti acilmaz, ayar kapaliyken kart acilmaz; ek gorevlere kendiliginden hakem karti eklenmez. Panel ile esitleme: kart degisiklikleri yankilanmadan bir kez gider.kod",
-  "pub_date": "2026-11-30T05:10:27.362208200+00:00",
+  "version": "0.9.1-D.31",
+  "notes": "Kart kosusu: takilma bekcisi ilerlemeyi olcer, ajana once haber verir; uyari penceresinde ya da hic bitmeyen bekleme dongusunde kalan alt sureci kapatir; oturum baglami 180 bin tokeni asinca ajan ilerleme notu yazar ve kart temiz oturumla ayni daldan surer; grupta yoneticiye ya da @KART ile yazilan mesaj kosan karta canli gider; motorun Ingilizce engel metni Turkce gosterilir; makine kaydindaki gecersiz arac adi kaydi bozmaz ve diger bilgisayardaki duzeltme ezilmez; istege bagli arac (ad sonunda ?) bulunamazsa kart uyariyla baslar; plan dosyasindaki ust gorev baglanir. Toplu birlestirme: kirmizi turda bozan kart ikiye bolerek bulunur, digerleri birlesir; dusen testler ve ilk hata satirlari bozan kartin Istek bolumune geri bildirim olarak yazilir; bolme suresi sinirli. PCB ve araclar: KiCad Python kurulumuna uyari penceresini bastiran kullanici ayari eklenir; skill'de betik ve bekleme kurallari en ustte; indirme kaniti zip icin yanlis imza hatasi yazmaz. Yontem skill'leri: sistematik hata ayiklama ve bitti demeden dogrula; kalite hakemi once kabul olcutune uyumu sonra kaliteyi denetler. Ayarlar: bilgisayar bilgisayar esitleme kipi ve tek tusla sunucu esitlemesine gecis ya da karma kipe donus.",
+  "pub_date": "2026-11-30T09:44:59.353486100+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.30/BYS-Ofis_0.9.1-D.30_x64-setup.exe",
-      "sha256": "6ab1218c021d099ebb252c4b3d32affceea79123dd633dc34f907659174c53db",
-      "url_zip": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.30/BYS-Ofis_0.9.1-D.30_x64-portatif.zip",
-      "sha256_zip": "755cb3623a55432b0394005c53572318cf52e7db3d5fdb1b5661593322fd9913"
+      "url": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.31/BYS-Ofis_0.9.1-D.31_x64-setup.exe",
+      "sha256": "07b2aa7eb47244bc37405799aaea14ddf1ba0b1d1b8140d3ee42c3d3992c2f24",
+      "url_zip": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.31/BYS-Ofis_0.9.1-D.31_x64-portatif.zip",
+      "sha256_zip": "c334bc77a00e46afe0a4c0e363ae3aeacace570c1cc6d8c7ac99ef5e5e2c3030"
     }
   },
   "app": "bysofis",
-  "imza": "57fe62f58451bf6a39f7d6d5073c4de35c345d7e6f5009fc0b04464c81c4ad525fee1634f9b155e7cb2775fad3df4b1962fbb11bbc35e84e49b9ec3f00c1ac02"
+  "imza": "15ae5205972442fdbd305a9b760d77cb6b744a1dba5b713d28f9c2d6c202159e2d4c845ab668a985dbddf1654a881b29e88d45ba1a6f5dec6772a32805c0fc06"
 }

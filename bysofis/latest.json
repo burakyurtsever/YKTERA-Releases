@@ -1,15 +1,15 @@
 {
-  "version": "0.9.1-D.32",
-  "notes": "Kart yasam dongusu bagimsiz denetimden gecti. Yonetici proje duraklatmasini ve isin gercek bekleme nedenini gorur; sohbette baslat, durdur, beklet, surdur, iptal, oncelik talimatlari uygulanir, yapamadigi Genel Mudur'e gider; duraklatilmis proje grup basliginda, Tahta'da ve kartta Surdur dugmesiyle gorunur. Baglam tavaninda kart is bitmis sayilip teste gitmez, sisik oturum yeniden acilmaz; arka planda calisan alt ajan ya da uzun komut bitmeden kosu kesilmez; bos raporlu kart is bitti denmez; triyajin geri gonder karari ve ozel notu karta uygulanir. Hakem bulgusu baska acik karta bagliysa tur sayilmaz, kart o karti bekler. Devam karti yarim kalan kartin dalindan baslar; ara calisma dosyalari kart klasorunde korunur. Cevapsiz kullanici mesaji yeni oturuma gecer; kosan karta yazilan mesaj kartin calistigi bilgisayarda canli iletilir. Dongu birlestirme testinde donmaz; belirsiz test turu, gecici engel ve kurtarma sinirli; uyuyan bilgisayarin eski kaydi isi geri sarmaz; coken bilgisayarin karti devralinir; bayat bekleme nedeni gosterilmez. Kota dolunca sonradan kurulan Claude'a devredilir. Durdurulan kartin arka plan surecleri kapanir; KiCad korumasi her PCB kartinda kurulur. Sohbet kartsiz 'gorev baslattim' demez, bekleyen oneri sessizce kapanmaz. ajans saglik motorlari, esitlemeyi, diger bilgisayar surumlerini ve araclari gosterir. Holding isleri: OpenGame Oyun Studyosu, otomatik skill secimi, hafiza indeksi ve hafiza ara, butce kapisi ve istek kuyrugu, kampuste proje odalari.",
-  "pub_date": "2026-11-30T15:32:26.193216200+00:00",
+  "version": "0.9.1-D.33",
+  "notes": "Proje ve sirket sihirbazi: sirket eklenince listeye yazilir, sirket adimi guncel secim listesi gosterir, klasor adi sirket diye onerilmez; kisaltmalar 2-4 karakter, kurala gore otomatik duzeltilir ve ozette degistirilebilir; kurulum yarim kalirsa ya da vazgecilirse yazilan her sey geri alinir, tekrar denemede zaten var hatasi cikmaz. Esitleme: yeni olusturulan ya da geri yuklenen dosyalar baska bilgisayarin eski silme isaretiyle silinmez; esitlemenin sildigi her dosya yedeklenir ve kayda duser; yeni kurulum dogrudan sunucu esitlemesiyle acilir, hesabin ilk masaustu cihazi tum hesabi paylasir; kip degisince nabiz hemen gider. Ek hafiza: Ayarlar > Makineler > Klasorler'den mevcut not kasaniz (or. Obsidian) ek hafiza olarak eklenir; ajanlar okur ve arar, yazmaz. Hesap anahtari yedegi alinir ve yedekten geri yuklenir. Kaldirici kullanici verisini sormadan silmez, bilinmeyen argumanda yardim gosterir. Uygulama kapaninca gomulu tarayici kapanir. Yeni kurulumda kartlar klasoru olusur; eski kurulum dosyalari temizlenir; durum metinleri tutarli; cihaz BYS makine adiyla kaydolur.",
+  "pub_date": "2026-11-30T18:55:59.786383700+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.32/BYS-Ofis_0.9.1-D.32_x64-setup.exe",
-      "sha256": "c3dc14da2c6e259c729733467463b2f5f1cf7adb5003243e4424231c4dc81316",
-      "url_zip": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.32/BYS-Ofis_0.9.1-D.32_x64-portatif.zip",
-      "sha256_zip": "22d77c57d01d7cb74a1586654e4b5fb5f39017bc2e7e9ad60ee1fc9b26693023"
+      "url": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.33/BYS-Ofis_0.9.1-D.33_x64-setup.exe",
+      "sha256": "1a3d7f5976bfbc3793016da726307ad4114369370163f2d7cbdf57e8ec0b5f91",
+      "url_zip": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.33/BYS-Ofis_0.9.1-D.33_x64-portatif.zip",
+      "sha256_zip": "f8656545eaa2266432b8f7d92b31353654909d0208309f45c2d4761bbe3a9bdf"
     }
   },
   "app": "bysofis",
-  "imza": "51d7da1dfbc3b7270b5fc2bdd69b1b6331fefdf94d289240e2b2158efc026a8cdc2e6c508071ef3fb023d2fa00e3360018257da34bc0cce06c77c5e5fdadc10e"
+  "imza": "6a60449f281e457cc7f0174b64ab10c639c7de82031832e8d741c5b4a43eab9bb9516e2d8f3eb44f91f10e564b0c75e532dc8ceecd15d9dac668b802f53dfc09"
 }

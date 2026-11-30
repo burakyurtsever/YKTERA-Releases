@@ -1,15 +1,15 @@
 {
-  "version": "0.9.1-D.31",
-  "notes": "Kart kosusu: takilma bekcisi ilerlemeyi olcer, ajana once haber verir; uyari penceresinde ya da hic bitmeyen bekleme dongusunde kalan alt sureci kapatir; oturum baglami 180 bin tokeni asinca ajan ilerleme notu yazar ve kart temiz oturumla ayni daldan surer; grupta yoneticiye ya da @KART ile yazilan mesaj kosan karta canli gider; motorun Ingilizce engel metni Turkce gosterilir; makine kaydindaki gecersiz arac adi kaydi bozmaz ve diger bilgisayardaki duzeltme ezilmez; istege bagli arac (ad sonunda ?) bulunamazsa kart uyariyla baslar; plan dosyasindaki ust gorev baglanir. Toplu birlestirme: kirmizi turda bozan kart ikiye bolerek bulunur, digerleri birlesir; dusen testler ve ilk hata satirlari bozan kartin Istek bolumune geri bildirim olarak yazilir; bolme suresi sinirli. PCB ve araclar: KiCad Python kurulumuna uyari penceresini bastiran kullanici ayari eklenir; skill'de betik ve bekleme kurallari en ustte; indirme kaniti zip icin yanlis imza hatasi yazmaz. Yontem skill'leri: sistematik hata ayiklama ve bitti demeden dogrula; kalite hakemi once kabul olcutune uyumu sonra kaliteyi denetler. Ayarlar: bilgisayar bilgisayar esitleme kipi ve tek tusla sunucu esitlemesine gecis ya da karma kipe donus.",
-  "pub_date": "2026-11-30T09:44:59.353486100+00:00",
+  "version": "0.9.1-D.32",
+  "notes": "Kart yasam dongusu bagimsiz denetimden gecti. Yonetici proje duraklatmasini ve isin gercek bekleme nedenini gorur; sohbette baslat, durdur, beklet, surdur, iptal, oncelik talimatlari uygulanir, yapamadigi Genel Mudur'e gider; duraklatilmis proje grup basliginda, Tahta'da ve kartta Surdur dugmesiyle gorunur. Baglam tavaninda kart is bitmis sayilip teste gitmez, sisik oturum yeniden acilmaz; arka planda calisan alt ajan ya da uzun komut bitmeden kosu kesilmez; bos raporlu kart is bitti denmez; triyajin geri gonder karari ve ozel notu karta uygulanir. Hakem bulgusu baska acik karta bagliysa tur sayilmaz, kart o karti bekler. Devam karti yarim kalan kartin dalindan baslar; ara calisma dosyalari kart klasorunde korunur. Cevapsiz kullanici mesaji yeni oturuma gecer; kosan karta yazilan mesaj kartin calistigi bilgisayarda canli iletilir. Dongu birlestirme testinde donmaz; belirsiz test turu, gecici engel ve kurtarma sinirli; uyuyan bilgisayarin eski kaydi isi geri sarmaz; coken bilgisayarin karti devralinir; bayat bekleme nedeni gosterilmez. Kota dolunca sonradan kurulan Claude'a devredilir. Durdurulan kartin arka plan surecleri kapanir; KiCad korumasi her PCB kartinda kurulur. Sohbet kartsiz 'gorev baslattim' demez, bekleyen oneri sessizce kapanmaz. ajans saglik motorlari, esitlemeyi, diger bilgisayar surumlerini ve araclari gosterir. Holding isleri: OpenGame Oyun Studyosu, otomatik skill secimi, hafiza indeksi ve hafiza ara, butce kapisi ve istek kuyrugu, kampuste proje odalari.",
+  "pub_date": "2026-11-30T15:32:26.193216200+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.31/BYS-Ofis_0.9.1-D.31_x64-setup.exe",
-      "sha256": "07b2aa7eb47244bc37405799aaea14ddf1ba0b1d1b8140d3ee42c3d3992c2f24",
-      "url_zip": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.31/BYS-Ofis_0.9.1-D.31_x64-portatif.zip",
-      "sha256_zip": "c334bc77a00e46afe0a4c0e363ae3aeacace570c1cc6d8c7ac99ef5e5e2c3030"
+      "url": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.32/BYS-Ofis_0.9.1-D.32_x64-setup.exe",
+      "sha256": "c3dc14da2c6e259c729733467463b2f5f1cf7adb5003243e4424231c4dc81316",
+      "url_zip": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.32/BYS-Ofis_0.9.1-D.32_x64-portatif.zip",
+      "sha256_zip": "22d77c57d01d7cb74a1586654e4b5fb5f39017bc2e7e9ad60ee1fc9b26693023"
     }
   },
   "app": "bysofis",
-  "imza": "15ae5205972442fdbd305a9b760d77cb6b744a1dba5b713d28f9c2d6c202159e2d4c845ab668a985dbddf1654a881b29e88d45ba1a6f5dec6772a32805c0fc06"
+  "imza": "51d7da1dfbc3b7270b5fc2bdd69b1b6331fefdf94d289240e2b2158efc026a8cdc2e6c508071ef3fb023d2fa00e3360018257da34bc0cce06c77c5e5fdadc10e"
 }

@@ -1,15 +1,15 @@
 {
-  "version": "0.9.1-D.29",
-  "notes": "PCB tasarimi: yeni yerlesim ve yonlendirme yontemi. Ajan KiCad dosyasini elle duzenlemez; kucuk bir plan dosyasi uzerinde calisir, kartin resmini gorerek yerlestirir, cip veri sayfalarindaki onerilen yerlesimi tekrar kullanilabilir sablona cevirir, izleri otomatik yonlendirici (Freerouting) ceker, DRC hatalari resim uzerinde isaretlenir. KiCad aciksa degisiklikler canli olarak pencerede gorunur (KiCad API). Gerekli araclar (KiCad Python, kicad-python, Freerouting) resmi kaynaktan kullanici klasorune kurulur. PCB kartlari bitince ust/alt kart gorselleri kartta ve Gunluk te gorunur; planlayici PCB islerine dogru skill ve araclari kendiliginden verir. Bagimsiz inceleme duzeltmeleri: inceleme her zaman projenin ev bilgisayarinda ve incelenen isin kendi surumunde yapilir; urun bulunamazsa yanlis alarm ve duzeltme karti uretilmez; ayni is iki kez incelenmez; guncellemeden once kabul edilmis asamalar toplu incelenmez. Diger duzeltmeler: git deposu olan projede yanlis kod",
-  "pub_date": "2026-11-29T21:28:30.217831100+00:00",
+  "version": "0.9.1-D.30",
+  "notes": "Esitleme: kartlarin sunucuya ilk yuklenmesi sunucu hiz sinirina uyar ve kaldigi yerden surer; tam alim sayaclari tutarli; hesap genelinde tek komutla sunucu esitlemesine gecis (ajans esitle gecis), diger bilgisayarlar bos anlarinda kendiliginden gecer; guncellenen bilgisayar olu sayilmaz. Kart kosusu: eski ya da kilitli calisma klasoru karti durdurmaz, kart yeni klasorde kurulur; durdurulan ya da biten kartin arka planda biraktigi surecler kapanir; eski kartlarda bos kalan skill'ler kosu basinda eslenir. PCB: resmi Freerouting paketi kurulabilir, jar ve Java kurulumu da arac sayilir; KiCad betikleri uyari penceresinde takilmaz, her islem zaman sinirli; cikti UTF-8 ve sabit sonuc satiri, hazir bekleme komutu; yonlendirme duzlesince tur erken biter. Bagimsiz inceleme: ayni bulgu icin ikinci duzeltme karti acilmaz, ayar kapaliyken kart acilmaz; ek gorevlere kendiliginden hakem karti eklenmez. Panel ile esitleme: kart degisiklikleri yankilanmadan bir kez gider.kod",
+  "pub_date": "2026-11-30T05:10:27.362208200+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.29/BYS-Ofis_0.9.1-D.29_x64-setup.exe",
-      "sha256": "0190704032f18cb468a056804f834019d4e6dd4f06bd6d1f5d74a9e6c508486c",
-      "url_zip": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.29/BYS-Ofis_0.9.1-D.29_x64-portatif.zip",
-      "sha256_zip": "d6a37d41c7d29b1175074a5e2271e33758fee6ace939b9e6be889e1d40674fb3"
+      "url": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.30/BYS-Ofis_0.9.1-D.30_x64-setup.exe",
+      "sha256": "6ab1218c021d099ebb252c4b3d32affceea79123dd633dc34f907659174c53db",
+      "url_zip": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.30/BYS-Ofis_0.9.1-D.30_x64-portatif.zip",
+      "sha256_zip": "755cb3623a55432b0394005c53572318cf52e7db3d5fdb1b5661593322fd9913"
     }
   },
   "app": "bysofis",
-  "imza": "fe5734f88fb908c85f38c31c32079de92d9910b4357bd23a452443c8b2cfb09e13c3d91572db08da7c883ae551ae5bb946d7e703c88204f95a28219fad1a6a00"
+  "imza": "57fe62f58451bf6a39f7d6d5073c4de35c345d7e6f5009fc0b04464c81c4ad525fee1634f9b155e7cb2775fad3df4b1962fbb11bbc35e84e49b9ec3f00c1ac02"
 }

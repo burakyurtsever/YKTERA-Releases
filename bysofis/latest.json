@@ -1,15 +1,15 @@
 {
-  "version": "0.9.1-D.34",
-  "notes": "Proje ve sirket sihirbazi: planlayici plana sema disi alan (or. kokte ad) yazinca plan artik reddedilmez; fazla alanlar atilir, kokteki ad proje adina tasinir; gecersiz planin ham cevabi tani icin saklanir, gunlukte planlayan yazilir. Konusmalarda secenekli sorularda secilen secenek dolu renk ve onay isaretiyle gorunur, onerilen secenek secili sanilmaz. Kartlar ve Onay: yonetici onayindaki kart Yonetici inceliyor yazar. Kart ici sade: bekleyen kartta neyi bekledigi ve tahmini baslama/bitis ustte Sira satirinda; Istek Ayrinti bolumune alindi, acikta Kabul olcutleri kalir. Birlestirme: yeni eklenen paketin ^/~ surumu kilit dosyasiyla sabitse kapi durdurmaz; ajanlar bagimliligi tam surumle ya da kilit dosyasiyla teslim eder; kapi reddi ayni nedenle karta tekrar tekrar yazilmaz ve 5 dakikada gerekcesiyle ajana geri gider. Kota: Antigravity Claude/GPT kotasi dolunca Gemini modelleri dolu sayilmaz, isler Gemini ile surer; kota mesaji acilis gununu yazar (Cumartesi 23:00). Bagimsiz inceleme duzeltmesi Opus ile kosar. Bekci: uretici markasi urun sozcugu.",
-  "pub_date": "2026-12-01T12:23:26.513696100+00:00",
+  "version": "0.9.1-D.35",
+  "notes": "Hizlanma: kilometre tasinda sohbetten acilan ek isler ve inceleme duzeltmeleri Opus ile kosar, Fable yalniz plan ve denetimde; bas ajan buyuk duzeltmeyi alt karta verir; bagimsiz inceleme kabul testlerini yeniden kosmaz, kilometre tasi tek inceleme turuyla kapanir, duzeltmeden sonra ikinci inceleme ve test turu acilmaz. Bagimli kart geri gonderilince bitmis is yeniden kosmaz, dosyalar cakismiyorsa dali yeni tabana tasinir. node_modules ya da derleme ciktisi iceren dal temiz sayilmaz. Alt kartlarini bekleyen gorev bos uyari almaz. Karta yalniz projenin diline uygun beceriler ve ilgili hafiza kayitlari verilir.",
+  "pub_date": "2026-12-01T13:40:48.521282900+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.34/BYS-Ofis_0.9.1-D.34_x64-setup.exe",
-      "sha256": "a59c294ca570f4b7310c6a97051043ddc26ad4e0879ca998a682112f199982a9",
-      "url_zip": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.34/BYS-Ofis_0.9.1-D.34_x64-portatif.zip",
-      "sha256_zip": "4e457cea60ee5cb8fc5ec67988913958e1046c6f0a75bc87f513daa938440d93"
+      "url": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.35/BYS-Ofis_0.9.1-D.35_x64-setup.exe",
+      "sha256": "b07593e27b7117d0966f693d4d30b4f304718b2b24cb30d006f09b0d6c40194f",
+      "url_zip": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.35/BYS-Ofis_0.9.1-D.35_x64-portatif.zip",
+      "sha256_zip": "003b02235fdd38edabf463f5fbde43afcddba47e2412010dd0678b9f813864d8"
     }
   },
   "app": "bysofis",
-  "imza": "fa01fd7aa0768b461182031b11734735ce834c95ef7a8f6e187aacc2094255f47ec532723f9ea4ace88d75d66c7769a9e41fc39ded8598779d2d738f1203ac04"
+  "imza": "f85696c8baf9982f6a258cddf49d18df45809d8ce4adb0b3017e9917360f2e09b78f17ad354721703cbb5bfa95f81bd2180cab089aa5900212c736dd3dd3b405"
 }

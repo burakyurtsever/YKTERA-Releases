@@ -1,15 +1,15 @@
 {
-  "version": "0.9.1-D.33",
-  "notes": "Proje ve sirket sihirbazi: sirket eklenince listeye yazilir, sirket adimi guncel secim listesi gosterir, klasor adi sirket diye onerilmez; kisaltmalar 2-4 karakter, kurala gore otomatik duzeltilir ve ozette degistirilebilir; kurulum yarim kalirsa ya da vazgecilirse yazilan her sey geri alinir, tekrar denemede zaten var hatasi cikmaz. Esitleme: yeni olusturulan ya da geri yuklenen dosyalar baska bilgisayarin eski silme isaretiyle silinmez; esitlemenin sildigi her dosya yedeklenir ve kayda duser; yeni kurulum dogrudan sunucu esitlemesiyle acilir, hesabin ilk masaustu cihazi tum hesabi paylasir; kip degisince nabiz hemen gider. Ek hafiza: Ayarlar > Makineler > Klasorler'den mevcut not kasaniz (or. Obsidian) ek hafiza olarak eklenir; ajanlar okur ve arar, yazmaz. Hesap anahtari yedegi alinir ve yedekten geri yuklenir. Kaldirici kullanici verisini sormadan silmez, bilinmeyen argumanda yardim gosterir. Uygulama kapaninca gomulu tarayici kapanir. Yeni kurulumda kartlar klasoru olusur; eski kurulum dosyalari temizlenir; durum metinleri tutarli; cihaz BYS makine adiyla kaydolur.",
-  "pub_date": "2026-11-30T18:55:59.786383700+00:00",
+  "version": "0.9.1-D.34",
+  "notes": "Proje ve sirket sihirbazi: planlayici plana sema disi alan (or. kokte ad) yazinca plan artik reddedilmez; fazla alanlar atilir, kokteki ad proje adina tasinir; gecersiz planin ham cevabi tani icin saklanir, gunlukte planlayan yazilir. Konusmalarda secenekli sorularda secilen secenek dolu renk ve onay isaretiyle gorunur, onerilen secenek secili sanilmaz. Kartlar ve Onay: yonetici onayindaki kart Yonetici inceliyor yazar. Kart ici sade: bekleyen kartta neyi bekledigi ve tahmini baslama/bitis ustte Sira satirinda; Istek Ayrinti bolumune alindi, acikta Kabul olcutleri kalir. Birlestirme: yeni eklenen paketin ^/~ surumu kilit dosyasiyla sabitse kapi durdurmaz; ajanlar bagimliligi tam surumle ya da kilit dosyasiyla teslim eder; kapi reddi ayni nedenle karta tekrar tekrar yazilmaz ve 5 dakikada gerekcesiyle ajana geri gider. Kota: Antigravity Claude/GPT kotasi dolunca Gemini modelleri dolu sayilmaz, isler Gemini ile surer; kota mesaji acilis gununu yazar (Cumartesi 23:00). Bagimsiz inceleme duzeltmesi Opus ile kosar. Bekci: uretici markasi urun sozcugu.",
+  "pub_date": "2026-12-01T12:23:26.513696100+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.33/BYS-Ofis_0.9.1-D.33_x64-setup.exe",
-      "sha256": "1a3d7f5976bfbc3793016da726307ad4114369370163f2d7cbdf57e8ec0b5f91",
-      "url_zip": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.33/BYS-Ofis_0.9.1-D.33_x64-portatif.zip",
-      "sha256_zip": "f8656545eaa2266432b8f7d92b31353654909d0208309f45c2d4761bbe3a9bdf"
+      "url": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.34/BYS-Ofis_0.9.1-D.34_x64-setup.exe",
+      "sha256": "a59c294ca570f4b7310c6a97051043ddc26ad4e0879ca998a682112f199982a9",
+      "url_zip": "https://github.com/burakyurtsever/YKTERA-Releases/releases/download/bysofis-v0.9.1-D.34/BYS-Ofis_0.9.1-D.34_x64-portatif.zip",
+      "sha256_zip": "4e457cea60ee5cb8fc5ec67988913958e1046c6f0a75bc87f513daa938440d93"
     }
   },
   "app": "bysofis",
-  "imza": "6a60449f281e457cc7f0174b64ab10c639c7de82031832e8d741c5b4a43eab9bb9516e2d8f3eb44f91f10e564b0c75e532dc8ceecd15d9dac668b802f53dfc09"
+  "imza": "fa01fd7aa0768b461182031b11734735ce834c95ef7a8f6e187aacc2094255f47ec532723f9ea4ace88d75d66c7769a9e41fc39ded8598779d2d738f1203ac04"
 }
